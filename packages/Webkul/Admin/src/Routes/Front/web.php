@@ -1,9 +1,10 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use Webkul\Admin\Http\Controllers\Controller;
 
 /**
  * Home routes.
+ * 
+ * We redirect the root to the admin login.
+ * The landing page route is defined in routes/web.php.
  */
-Route::get('/', [Controller::class, 'redirectToLogin'])->name('krayin.home');
